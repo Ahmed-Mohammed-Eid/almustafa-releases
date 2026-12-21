@@ -1,10 +1,11 @@
 {
-  "version": "0.1.41",
-  "minVersion": "0.0.0",
-  "notes": "تحديث تلقائي للتطبيق من داخله.",
-  "pub_date": "2026-12-21T06:59:01.724Z",
+  "version": "0.1.42",
+  "minVersion": "0.1.42",
+  "minVersionSince": "2026-12-21T07:46:30.857Z",
+  "notes": "ربط التحديث الإجباري بالسيرفر.",
+  "pub_date": "2026-12-21T07:46:30.858Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.41/almustafa-staff-0.1.41-arm64-release.apk",
-    "sha256": "5e35b46f2c23310b99c656ac30145e0e9c2d85a4cbf25d5a2d4ca419bf5e47bc"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.42/almustafa-staff-0.1.42-arm64-release.apk",
+    "sha256": "53ed3d5b5beb5f8ca3020293c23499453026cd1ffebaafa61a601177bf9ad7d0"
   }
 }
