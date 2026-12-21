@@ -1,10 +1,11 @@
 {
-  "version": "0.1.34",
+  "version": "0.1.35",
   "minVersion": "0.0.0",
-  "notes": "تحديث تلقائي للتطبيق من داخله.",
-  "pub_date": "2026-12-21T07:28:08.225Z",
+  "minVersionSince": "2026-12-21T07:55:34.481Z",
+  "notes": "تحسينات في نظام التحديث.",
+  "pub_date": "2026-12-21T07:55:34.482Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/client-v0.1.34/almustafa-client-0.1.34-arm64-release.apk",
-    "sha256": "ca14fe137689dfb458fc4a5c2920ab10b1551e055c0d1636e3188038f83e4c85"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/client-v0.1.35/almustafa-client-0.1.35-arm64-release.apk",
+    "sha256": "453a91f25c3c8ead2dc1f4eea5a090be0206db8d77942e211e0280d16e9a06fb"
   }
 }
