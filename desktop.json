@@ -1,0 +1,13 @@
+{
+  "version": "0.1.83",
+  "minVersion": "0.0.0",
+  "notes": "تحديث تلقائي للبرنامج من داخله.",
+  "pub_date": "2026-12-21T06:20:13.324Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.83/almustafa-desktop-0.1.83-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUptZ0E4cmNjNTZmbmZEYUdIR2l4b012Tk95Vk1WNUNBcDZNZFozdWdEQ2s0bjdWc3dJajVxTmxUdmFIVjF4M1JGam9LWlliM0Vuc216MEZwa1IyaHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM0MDExCWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjgzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuODMKcWs5SWpZV0ZPN1pwNnFoZXFnY2h0TGF4QnZYNHZWTXU5YTJ3Y2h3N29vMVYrS3pKOWRndEpvOWIycFBxSTh0YUYxUWUyVzY1SUloUGorRk5IUmVIQkE9PQo=",
+      "sha256": "583784c034f6cdcc8d35f03ba04471ea74ac55e17dc043e6f7fe8c5f52d5051b"
+    }
+  }
+}
