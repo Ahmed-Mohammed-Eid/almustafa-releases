@@ -1,11 +1,11 @@
 {
-  "version": "0.1.36",
+  "version": "0.1.37",
   "minVersion": "0.1.36",
   "minVersionSince": "2026-12-22T07:32:50.535Z",
-  "notes": "رسوم التوصيل ورسوم المحفظة الإلكترونية، وإصلاحات في التقارير.",
-  "pub_date": "2026-12-22T07:32:50.537Z",
+  "notes": "التطبيق بقى يتثبت على الموبايلات القديمة كمان.",
+  "pub_date": "2026-12-22T09:05:59.145Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/client-v0.1.36/almustafa-client-0.1.36-arm64-release.apk",
-    "sha256": "3764f1852e8322fb0de9788fdacda840af84c21010a920e1c19dc8e5efbba5d4"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/client-v0.1.37/almustafa-client-0.1.37-universal-release.apk",
+    "sha256": "dbaead2b76fa8709f89b457132627afcb3436fa8dd4a53d1a7cb51632921f962"
   }
 }
