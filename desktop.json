@@ -1,14 +1,14 @@
 {
-  "version": "0.1.86",
-  "minVersion": "0.1.86",
-  "minVersionSince": "2026-12-22T08:05:38.925Z",
-  "notes": "الخصم بيتوزع على القطع في المرتجعات.",
-  "pub_date": "2026-12-22T08:05:38.926Z",
+  "version": "0.1.87",
+  "minVersion": "0.1.87",
+  "minVersionSince": "2026-12-22T09:43:40.860Z",
+  "notes": "تصميم جديد لإيصالات الطباعة الحرارية 80 و58 مم: فواتير المبيعات والمشتريات والتقارير.",
+  "pub_date": "2026-12-22T09:43:40.862Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.86/almustafa-desktop-0.1.86-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUxQTjBibnA0SEVvU1VPTjhTQzNhUDBwSWJNYUFUQzBodktKSkxlTEV5b1Y0bklra2ZWbWQ0WE1TYlA0R3NvTFF3eEZuQ25jVVFlNWN2bUFNUk5hYWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTI2NzM4CWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjg2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuODYKOWtBcDZ1SlU1NEZDQWRMbGFOUHVRMFJHbW9yU0gycVFRTkxlRnZpZWJQcEhjY01FSmVxcUtpMXhmcjNpbTJrSjhzWnhnNU8ydlNCRDZLekRPYXd0RGc9PQo=",
-      "sha256": "3d3b57330c3c811b0f8516ce240bc77a0d197e63116505aeda07c2c3c365e890"
+      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.87/almustafa-desktop-0.1.87-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUNHU0hZL05ubmFib0hFM0g3b2RMQlpLU3p6NnllTm1UOVI3TnoxcEowSTdCT295K0h4c2ZUT1owbVNITGtYN0dQYVA3VlpQYWErMEpwSjV1UXIrMEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTMyNjIwCWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjg3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuODcKN2Jva2tNb3VaZkdBSDVtZWtGdGRIN2gvQ2tqQjY3TGgwRUNFZDhqUkdNWlNyQ28rdkZJY1ZjN3B5KzRMSGFobHVNcms1QVFjc1B6SUYzQ2d3cld3Qnc9PQo=",
+      "sha256": "ff42763df437e3d15df8ddece66fbbee490436d6549dc960e3ae2cf3eab6a78a"
     }
   }
 }
