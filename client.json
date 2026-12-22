@@ -1,11 +1,11 @@
 {
-  "version": "0.1.35",
-  "minVersion": "0.0.0",
-  "minVersionSince": "2026-12-21T07:55:34.481Z",
-  "notes": "تحسينات في نظام التحديث.",
-  "pub_date": "2026-12-21T07:55:34.482Z",
+  "version": "0.1.36",
+  "minVersion": "0.1.36",
+  "minVersionSince": "2026-12-22T07:32:50.535Z",
+  "notes": "رسوم التوصيل ورسوم المحفظة الإلكترونية، وإصلاحات في التقارير.",
+  "pub_date": "2026-12-22T07:32:50.537Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/client-v0.1.35/almustafa-client-0.1.35-arm64-release.apk",
-    "sha256": "453a91f25c3c8ead2dc1f4eea5a090be0206db8d77942e211e0280d16e9a06fb"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/client-v0.1.36/almustafa-client-0.1.36-arm64-release.apk",
+    "sha256": "3764f1852e8322fb0de9788fdacda840af84c21010a920e1c19dc8e5efbba5d4"
   }
 }
