@@ -1,11 +1,11 @@
 {
-  "version": "0.1.44",
+  "version": "0.1.45",
   "minVersion": "0.1.44",
   "minVersionSince": "2026-12-22T08:10:14.640Z",
-  "notes": "الخصم بيتوزع على القطع في المرتجعات.",
-  "pub_date": "2026-12-22T08:10:14.642Z",
+  "notes": "التطبيق بقى يتثبت على الموبايلات القديمة كمان.",
+  "pub_date": "2026-12-22T08:58:02.059Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.44/almustafa-staff-0.1.44-arm64-release.apk",
-    "sha256": "4d44e00411943ba7b113812e53c021aa8c254e1e1a7c3cb05cf4702acc58f6ce"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.45/almustafa-staff-0.1.45-universal-release.apk",
+    "sha256": "79943e6e93cea6049f57079b0a613de34b669a99b3d4f5f5ae2e4e4b0e1312e5"
   }
 }
