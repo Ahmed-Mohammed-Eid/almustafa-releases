@@ -1,11 +1,11 @@
 {
-  "version": "0.1.43",
-  "minVersion": "0.1.43",
-  "minVersionSince": "2026-12-22T07:29:12.474Z",
-  "notes": "رسوم التوصيل ورسوم المحفظة الإلكترونية، وإصلاحات في التقارير.",
-  "pub_date": "2026-12-22T07:29:12.475Z",
+  "version": "0.1.44",
+  "minVersion": "0.1.44",
+  "minVersionSince": "2026-12-22T08:10:14.640Z",
+  "notes": "الخصم بيتوزع على القطع في المرتجعات.",
+  "pub_date": "2026-12-22T08:10:14.642Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.43/almustafa-staff-0.1.43-arm64-release.apk",
-    "sha256": "f26b2bd822e685dfb0ff0a71863e0f0367da0d0dfcba2da3346a5591522db041"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.44/almustafa-staff-0.1.44-arm64-release.apk",
+    "sha256": "4d44e00411943ba7b113812e53c021aa8c254e1e1a7c3cb05cf4702acc58f6ce"
   }
 }
