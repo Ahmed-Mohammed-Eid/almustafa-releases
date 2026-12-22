@@ -1,14 +1,14 @@
 {
-  "version": "0.1.84",
-  "minVersion": "0.0.0",
-  "minVersionSince": "2026-12-21T08:04:26.109Z",
-  "notes": "تحسينات في نظام التحديث.",
-  "pub_date": "2026-12-21T08:04:26.167Z",
+  "version": "0.1.85",
+  "minVersion": "0.1.85",
+  "minVersionSince": "2026-12-22T07:25:06.734Z",
+  "notes": "رسوم التوصيل ورسوم المحفظة الإلكترونية، وإصلاحات في التقارير.",
+  "pub_date": "2026-12-22T07:25:06.735Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.84/almustafa-desktop-0.1.84-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUNYbXFyU25iTm8vaWR3S2hWbUlheUROWFJuUkY0U29hZERqWitxRi91NERyVU9RajA4TDlab24zRXdIZ09jdWNxWkxDaks3aSs4MzV3N21wc1NGQ2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQwMjY1CWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjg0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuODQKejF6bWxWRk83SEdMUXJJUHU5RXhEb2N2bUdtQnFxSlRnYVc2Rml4ZXpQUWV3NjlLVUtTNjl1cUR2OWY1ZGhyUS93b3V3KzdKTWQ5RENyek9zRzNQREE9PQo=",
-      "sha256": "e88377e5379ca26f0b60f44139278bfea9703e591684d4db31fd1d23c8871f10"
+      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.85/almustafa-desktop-0.1.85-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUR1Rm1obGczRFBuQkVxN0NHU2NlVDBpUGowTzFqaVdtQ0E5NjZHQmhkMk5tYlFxZEdUT1hvNEFqS1RjSUFJTU42ajNLT0pUODFPTXl2Ynh4VjlCdWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTI0MzA2CWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjg1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuODUKRE5UTkJ5Y0NTaWRRRGhTcVhyL1ZhSmxlZU8vQmFITVRiQmgvbGJOeFBIaFZ3bzAxVDREN2RDZTBIOHdndW5YZlMrcmJEaXczOG9selBmRi9vejNOREE9PQo=",
+      "sha256": "e2f96760de05a34512fda9c0406a1e7671b0c27e20c68513fc93549a6b127013"
     }
   }
 }
