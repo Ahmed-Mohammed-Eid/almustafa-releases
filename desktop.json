@@ -1,14 +1,14 @@
 {
-  "version": "0.1.89",
-  "minVersion": "0.1.89",
-  "minVersionSince": "2026-12-23T10:10:23.419Z",
-  "notes": "توضيح المتبقي للعميل بعد الفاتورة في خط السير والطباعة",
-  "pub_date": "2026-12-23T10:10:23.420Z",
+  "version": "0.1.90",
+  "minVersion": "0.1.90",
+  "minVersionSince": "2026-12-23T14:54:05.454Z",
+  "notes": "صلاحيات متفرعة وتغيير دور المستخدم، الخزنة الرئيسية والفرعية كل واحدة على مسؤولها، تصميم جديد للفواتير والتقارير ومفردات المرتب",
+  "pub_date": "2026-12-23T14:54:05.455Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.89/almustafa-desktop-0.1.89-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUZKNmtGdGIvaGg5WnFvQXVKZG5oTWg4Vmc2WklXTEgzWlpPSG1zaTdhRmNYM3VtR0Y4VVllVjZUT3E3Q242ZVpIcGtrQ0tORHN6WkNNTk9rajF5OUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDIwNjIyCWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjg5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuODkKajRsM0VjdTdyb2hRa08vOFg3TUhJcWRPNk5Pd01udmk5aFBqekZ3Qm9aNmlGOW5RM0pseEZOdXpwZXJTRTJ2VCthbjhndWs1NjhFSjd1N1hZV3pNQWc9PQo=",
-      "sha256": "b76c95ca2ae198eb45ff0e4b563668062076f16f8409f2b03a128bb595f013f0"
+      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.90/almustafa-desktop-0.1.90-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUpEOW5Ud1pvdlNZWWlWaXlYank4VXlzaHUyd1FIcnV4bFZJNUxyQ1dwc05LemU0aVRPUUhYLzU2M0hsQkFpeFExeVg2VHBsQXN1Q240bGVxbUloL3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM3NjQ0CWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjkwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuOTAKY1dEOVYvZy8wQUE3SHRwRE5nMy9DTzdMcDhTVDRPMFYvU2FrOFBQdVE1OUNyWi9pRWk2V2FlSEtYRTJoZC9iUWI5OUtzQnJYb3ZhVjFoTEtSTjQwQ2c9PQo=",
+      "sha256": "0a42bb1844401383adf1a45c09ee0ad21e7717343b7a4b27bce0ad6f3846aae4"
     }
   }
 }
