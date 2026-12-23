@@ -1,11 +1,11 @@
 {
-  "version": "0.1.39",
-  "minVersion": "0.1.39",
-  "minVersionSince": "2026-12-23T08:18:29.458Z",
-  "notes": "شاشة رئيسية أوضح: موعد توصيلك القادم وإرسال إيصال التحويل جنب بعض والمنتجات ظاهرة أكتر، وإصلاح ظهور أعلى الشاشة تحت شريط الحالة.",
-  "pub_date": "2026-12-23T08:18:29.459Z",
+  "version": "0.1.40",
+  "minVersion": "0.1.40",
+  "minVersionSince": "2026-12-23T10:07:09.799Z",
+  "notes": "إصلاح ظهور الساعة والبطارية أعلى الشاشة",
+  "pub_date": "2026-12-23T10:07:09.799Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/client-v0.1.39/almustafa-client-0.1.39-universal-release.apk",
-    "sha256": "b6c0e9651738ffb0f556fd9117b81aa23f91223ead18ed189afe6c8f792d94ec"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/client-v0.1.40/almustafa-client-0.1.40-universal-release.apk",
+    "sha256": "f07cf24c67905d4d69db529cdfcf505dcea2926e3454318a09a4e927ee4e37d3"
   }
 }
