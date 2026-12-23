@@ -1,11 +1,11 @@
 {
-  "version": "0.1.38",
-  "minVersion": "0.1.36",
-  "minVersionSince": "2026-12-22T07:32:50.535Z",
-  "notes": "رسوم المحفظة بقت ظاهرة في سجل التحويلات وكشف الحساب.",
-  "pub_date": "2026-12-22T10:41:44.600Z",
+  "version": "0.1.39",
+  "minVersion": "0.1.39",
+  "minVersionSince": "2026-12-23T08:18:29.458Z",
+  "notes": "شاشة رئيسية أوضح: موعد توصيلك القادم وإرسال إيصال التحويل جنب بعض والمنتجات ظاهرة أكتر، وإصلاح ظهور أعلى الشاشة تحت شريط الحالة.",
+  "pub_date": "2026-12-23T08:18:29.459Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/client-v0.1.38/almustafa-client-0.1.38-universal-release.apk",
-    "sha256": "29c68a2ab989d95a73dc52e59d6ff94cf7054140c74af16bef07a829d3cfcffb"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/client-v0.1.39/almustafa-client-0.1.39-universal-release.apk",
+    "sha256": "b6c0e9651738ffb0f556fd9117b81aa23f91223ead18ed189afe6c8f792d94ec"
   }
 }
