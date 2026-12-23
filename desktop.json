@@ -1,14 +1,14 @@
 {
-  "version": "0.1.87",
-  "minVersion": "0.1.87",
-  "minVersionSince": "2026-12-22T09:43:40.860Z",
-  "notes": "تصميم جديد لإيصالات الطباعة الحرارية 80 و58 مم: فواتير المبيعات والمشتريات والتقارير.",
-  "pub_date": "2026-12-22T09:43:40.862Z",
+  "version": "0.1.88",
+  "minVersion": "0.1.88",
+  "minVersionSince": "2026-12-23T08:27:57.722Z",
+  "notes": "حفظ طلبات النواقص كمسودات وتحويلها لفاتورة مشتريات، والحساب السابق للعملاء في خط السير مع متابعة التحصيل.",
+  "pub_date": "2026-12-23T08:27:57.723Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.87/almustafa-desktop-0.1.87-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUNHU0hZL05ubmFib0hFM0g3b2RMQlpLU3p6NnllTm1UOVI3TnoxcEowSTdCT295K0h4c2ZUT1owbVNITGtYN0dQYVA3VlpQYWErMEpwSjV1UXIrMEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTMyNjIwCWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjg3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuODcKN2Jva2tNb3VaZkdBSDVtZWtGdGRIN2gvQ2tqQjY3TGgwRUNFZDhqUkdNWlNyQ28rdkZJY1ZjN3B5KzRMSGFobHVNcms1QVFjc1B6SUYzQ2d3cld3Qnc9PQo=",
-      "sha256": "ff42763df437e3d15df8ddece66fbbee490436d6549dc960e3ae2cf3eab6a78a"
+      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.88/almustafa-desktop-0.1.88-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRU9iWXlhMWY3NzdlVUViOFRyQ01OUzA5MzdSY0ZGYVp4MDZRaXFHRkZnUE5JY2dqa3ZCdDVXZVBkK2d3amxPbUlDS1dSSG5sV3FXMURFYUY4RGpaTmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE0NDc3CWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjg4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuODgKUkgzRHEyRzJReUhRcDRDWmRYOU9lMWNzYmk2L0JEV0Jrdlo2VU53aTh1Ujc5MWVKTW1QY2ZGeGo1a2swVk1XUUVENnhzVzJZblJtYkxwUG5CQ21PQkE9PQo=",
+      "sha256": "2661770b1dec7894ad3cda88d5239118a32901321696fc8a1267a79553375a54"
     }
   }
 }
