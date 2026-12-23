@@ -1,11 +1,11 @@
 {
-  "version": "0.1.46",
-  "minVersion": "0.1.46",
-  "minVersionSince": "2026-12-23T08:23:06.252Z",
-  "notes": "اختيار أي عميل من قائمة واحدة (والعملاء الموردين ظاهرين)، والإجمالي مع الحساب السابق في خط السير والتسليم.",
-  "pub_date": "2026-12-23T08:23:06.253Z",
+  "version": "0.1.47",
+  "minVersion": "0.1.47",
+  "minVersionSince": "2026-12-23T10:20:23.151Z",
+  "notes": "إصلاح شاشات التحضير: المسافات البيضا واسم الشركة والسحب بالعرض، وتوضيح رصيد العميل",
+  "pub_date": "2026-12-23T10:20:23.152Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.46/almustafa-staff-0.1.46-universal-release.apk",
-    "sha256": "d5d38a0360db397d2dbfab63a5586fa2e60ab122209545e0f3cc13117fd14b2b"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.47/almustafa-staff-0.1.47-universal-release.apk",
+    "sha256": "eba04b7add1d9ea7c73b734caf16e7665b6965c84b3e63c670740d93f79f5f64"
   }
 }
