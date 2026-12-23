@@ -1,11 +1,11 @@
 {
-  "version": "0.1.47",
-  "minVersion": "0.1.47",
-  "minVersionSince": "2026-12-23T10:20:23.151Z",
-  "notes": "إصلاح شاشات التحضير: المسافات البيضا واسم الشركة والسحب بالعرض، وتوضيح رصيد العميل",
-  "pub_date": "2026-12-23T10:20:23.152Z",
+  "version": "0.1.48",
+  "minVersion": "0.1.48",
+  "minVersionSince": "2026-12-23T15:03:29.265Z",
+  "notes": "التحصيل بيسمع في خزنة اللي حصّله",
+  "pub_date": "2026-12-23T15:03:29.266Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.47/almustafa-staff-0.1.47-universal-release.apk",
-    "sha256": "eba04b7add1d9ea7c73b734caf16e7665b6965c84b3e63c670740d93f79f5f64"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.48/almustafa-staff-0.1.48-universal-release.apk",
+    "sha256": "7459adec71c7a87a7fac601b422c551581b4a5ec77fd256b8e4a8a9013c05717"
   }
 }
