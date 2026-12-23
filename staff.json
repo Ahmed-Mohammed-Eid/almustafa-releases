@@ -1,11 +1,11 @@
 {
-  "version": "0.1.45",
-  "minVersion": "0.1.44",
-  "minVersionSince": "2026-12-22T08:10:14.640Z",
-  "notes": "التطبيق بقى يتثبت على الموبايلات القديمة كمان.",
-  "pub_date": "2026-12-22T08:58:02.059Z",
+  "version": "0.1.46",
+  "minVersion": "0.1.46",
+  "minVersionSince": "2026-12-23T08:23:06.252Z",
+  "notes": "اختيار أي عميل من قائمة واحدة (والعملاء الموردين ظاهرين)، والإجمالي مع الحساب السابق في خط السير والتسليم.",
+  "pub_date": "2026-12-23T08:23:06.253Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.45/almustafa-staff-0.1.45-universal-release.apk",
-    "sha256": "79943e6e93cea6049f57079b0a613de34b669a99b3d4f5f5ae2e4e4b0e1312e5"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.46/almustafa-staff-0.1.46-universal-release.apk",
+    "sha256": "d5d38a0360db397d2dbfab63a5586fa2e60ab122209545e0f3cc13117fd14b2b"
   }
 }
