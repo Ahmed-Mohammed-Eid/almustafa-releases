@@ -1,11 +1,11 @@
 {
-  "version": "0.1.48",
-  "minVersion": "0.1.48",
-  "minVersionSince": "2026-12-23T15:03:29.265Z",
-  "notes": "التحصيل بيسمع في خزنة اللي حصّله",
-  "pub_date": "2026-12-23T15:03:29.266Z",
+  "version": "0.1.49",
+  "minVersion": "0.1.49",
+  "minVersionSince": "2026-12-24T11:10:52.381Z",
+  "notes": "التحصيل بقى كاش فقط، وصفحة إعدادات فيها الوضع الداكن وألوان بتغيّر التطبيق كله وحجم الخط.",
+  "pub_date": "2026-12-24T11:10:52.382Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.48/almustafa-staff-0.1.48-universal-release.apk",
-    "sha256": "7459adec71c7a87a7fac601b422c551581b4a5ec77fd256b8e4a8a9013c05717"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.49/almustafa-staff-0.1.49-universal-release.apk",
+    "sha256": "210856c6903990d2269218bc3a9e59ae01e535362cf84a03e3a16a2c664723f5"
   }
 }
