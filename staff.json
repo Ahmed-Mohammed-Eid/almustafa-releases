@@ -1,11 +1,11 @@
 {
-  "version": "0.1.50",
-  "minVersion": "0.1.50",
-  "minVersionSince": "2026-12-24T14:27:34.846Z",
-  "notes": "لو المحاسب رفض تحصيل خارج الرحلات هتشوفه في شاشة العهدة ومعاه السبب.",
-  "pub_date": "2026-12-24T14:27:34.847Z",
+  "version": "0.1.51",
+  "minVersion": "0.1.51",
+  "minVersionSince": "2026-12-24T15:23:05.847Z",
+  "notes": "الكميات بقت بتظهر مختصرة وشاشات التحضير مبقتش تتزحلق بالعرض، وحركات جديدة لتغيير الثيم والألوان.",
+  "pub_date": "2026-12-24T15:23:05.848Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.50/almustafa-staff-0.1.50-universal-release.apk",
-    "sha256": "55054e6d02bf906251c832757e9b9fffe92233d6257607c2d8d86ab0a6bf46c4"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.51/almustafa-staff-0.1.51-universal-release.apk",
+    "sha256": "9d3aeae98e00dacfdb379544a7e7b9b6fae9f07c78f869ac0c83d537e197dac1"
   }
 }
