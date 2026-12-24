@@ -1,11 +1,11 @@
 {
-  "version": "0.1.40",
-  "minVersion": "0.1.40",
-  "minVersionSince": "2026-12-23T10:07:09.799Z",
-  "notes": "إصلاح ظهور الساعة والبطارية أعلى الشاشة",
-  "pub_date": "2026-12-23T10:07:09.799Z",
+  "version": "0.1.41",
+  "minVersion": "0.1.41",
+  "minVersionSince": "2026-12-24T11:14:59.856Z",
+  "notes": "صفحة إعدادات فيها الوضع الداكن وألوان بتغيّر التطبيق كله وحجم الخط، وشاشة منتجات أبسط.",
+  "pub_date": "2026-12-24T11:14:59.856Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/client-v0.1.40/almustafa-client-0.1.40-universal-release.apk",
-    "sha256": "f07cf24c67905d4d69db529cdfcf505dcea2926e3454318a09a4e927ee4e37d3"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/client-v0.1.41/almustafa-client-0.1.41-universal-release.apk",
+    "sha256": "d35d73324a67b64663e2c796d0749f1387791e6c74b3304922f2b2a9ccdc9381"
   }
 }
