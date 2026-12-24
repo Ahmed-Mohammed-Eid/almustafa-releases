@@ -1,11 +1,11 @@
 {
-  "version": "0.1.42",
-  "minVersion": "0.1.42",
-  "minVersionSince": "2026-12-24T11:25:47.285Z",
-  "notes": "صفحة إعدادات فيها الوضع الداكن وألوان بتغيّر التطبيق كله وحجم الخط، وشاشة منتجات أبسط.",
-  "pub_date": "2026-12-24T11:25:47.285Z",
+  "version": "0.1.43",
+  "minVersion": "0.1.43",
+  "minVersionSince": "2026-12-24T15:29:25.063Z",
+  "notes": "المنتج بيطير للسلة لما تضيفه، وحركات جديدة لتغيير الثيم والألوان، وتحسينات في السلة.",
+  "pub_date": "2026-12-24T15:29:25.064Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/client-v0.1.42/almustafa-client-0.1.42-universal-release.apk",
-    "sha256": "df8cdaa2ce9bda0a4c75863464321a59d7228f22cd13e836a69d079c76fb521c"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/client-v0.1.43/almustafa-client-0.1.43-universal-release.apk",
+    "sha256": "2c1f629ce93f6aca7b1f9caa209ebfe41156b2601f64cc8615abd56896409df2"
   }
 }
