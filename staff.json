@@ -1,11 +1,11 @@
 {
-  "version": "0.1.49",
-  "minVersion": "0.1.49",
-  "minVersionSince": "2026-12-24T11:10:52.381Z",
-  "notes": "التحصيل بقى كاش فقط، وصفحة إعدادات فيها الوضع الداكن وألوان بتغيّر التطبيق كله وحجم الخط.",
-  "pub_date": "2026-12-24T11:10:52.382Z",
+  "version": "0.1.50",
+  "minVersion": "0.1.50",
+  "minVersionSince": "2026-12-24T14:27:34.846Z",
+  "notes": "لو المحاسب رفض تحصيل خارج الرحلات هتشوفه في شاشة العهدة ومعاه السبب.",
+  "pub_date": "2026-12-24T14:27:34.847Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.49/almustafa-staff-0.1.49-universal-release.apk",
-    "sha256": "210856c6903990d2269218bc3a9e59ae01e535362cf84a03e3a16a2c664723f5"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.50/almustafa-staff-0.1.50-universal-release.apk",
+    "sha256": "55054e6d02bf906251c832757e9b9fffe92233d6257607c2d8d86ab0a6bf46c4"
   }
 }
