@@ -1,14 +1,14 @@
 {
-  "version": "0.1.90",
-  "minVersion": "0.1.90",
-  "minVersionSince": "2026-12-23T14:54:05.454Z",
-  "notes": "صلاحيات متفرعة وتغيير دور المستخدم، الخزنة الرئيسية والفرعية كل واحدة على مسؤولها، تصميم جديد للفواتير والتقارير ومفردات المرتب",
-  "pub_date": "2026-12-23T14:54:05.455Z",
+  "version": "0.1.91",
+  "minVersion": "0.1.91",
+  "minVersionSince": "2026-12-24T14:25:38.819Z",
+  "notes": "شكل جديد للبرنامج كله بوضع داكن وألوان تختارها، وتعديل فواتير المبيعات والمشتريات وتغيير صاحبها، ورفض عهدة المندوب خارج الرحلات، وتكبير جداول الخزائن.",
+  "pub_date": "2026-12-24T14:25:38.820Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.90/almustafa-desktop-0.1.90-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUpEOW5Ud1pvdlNZWWlWaXlYank4VXlzaHUyd1FIcnV4bFZJNUxyQ1dwc05LemU0aVRPUUhYLzU2M0hsQkFpeFExeVg2VHBsQXN1Q240bGVxbUloL3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM3NjQ0CWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjkwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuOTAKY1dEOVYvZy8wQUE3SHRwRE5nMy9DTzdMcDhTVDRPMFYvU2FrOFBQdVE1OUNyWi9pRWk2V2FlSEtYRTJoZC9iUWI5OUtzQnJYb3ZhVjFoTEtSTjQwQ2c9PQo=",
-      "sha256": "0a42bb1844401383adf1a45c09ee0ad21e7717343b7a4b27bce0ad6f3846aae4"
+      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.91/almustafa-desktop-0.1.91-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUlITDQyZEhyTVJZY24vcGZOeGJmZVBSbDlocnZ4TlFjQzJ6cDNpMzQ2b2t1cnNqL3NrNzRzWTNHRDhoWFhRQmhqRW9mVk9SdUFDazQ1ZG04MmcyN2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTIyMzM4CWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjkxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuOTEKYVRBUUdsQjhjN1lsdUxHSVZNWjYxcmVGTExmQlcwdUJQUmxiemtKS0t5aitGM2J1bmxoQjVWZmVLMExvbHNCdDdCUkwzSEtabVJZbU8vbGVycXFsQnc9PQo=",
+      "sha256": "c32fdbdc3d5ff4eb2d7a9d442ba6de235f6c0b16ea8fdfe53ea982c47c7001dd"
     }
   }
 }
