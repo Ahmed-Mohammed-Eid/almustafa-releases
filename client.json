@@ -1,11 +1,11 @@
 {
-  "version": "0.1.44",
+  "version": "0.1.45",
   "minVersion": "0.1.44",
   "minVersionSince": "2026-12-24T17:07:53.694Z",
-  "notes": "ألوان أهدى وأفتح، والمنتج اللي من غير صورة بقى واضح وهو طاير للسلة، وإصلاح شكل الشريط السفلي.",
-  "pub_date": "2026-12-24T17:07:53.694Z",
+  "notes": "تسجيل الخروج من التطبيق يشتغل حتى لو الإنترنت مقطوع.",
+  "pub_date": "2026-12-25T10:22:05.091Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/client-v0.1.44/almustafa-client-0.1.44-universal-release.apk",
-    "sha256": "e0157d9f35af304724921a304361fe892b4d0de98cf7f2936f445de40a1ccb27"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/client-v0.1.45/almustafa-client-0.1.45-universal-release.apk",
+    "sha256": "88d22bb6b685ff7bfa47327e0cca9f3197ba313c189ca7ac6d36c0bf3088d010"
   }
 }
