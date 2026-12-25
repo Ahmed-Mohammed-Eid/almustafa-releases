@@ -1,14 +1,14 @@
 {
-  "version": "0.1.94",
+  "version": "0.1.95",
   "minVersion": "0.1.94",
   "minVersionSince": "2026-12-25T10:42:49.692Z",
-  "notes": "زر حفظ تصحيح التحصيل في الرحلة بقى يشتغل. الخزنة بتزيد باللي اتستلم فعلًا والناقص يفضل عهدة. البرنامج بيسأل قبل بيع يعدي حد الائتمان أو تحصيل أكبر من المستحق. ملف جرد Excel بيتقري أدق.",
-  "pub_date": "2026-12-25T10:32:27.170Z",
+  "notes": "تعديل السلفة أو المكافأة أو الخصم والتراجع عنها قبل ما تدخل مرتب، ومعاها سجل بالسبب. رصيد الصنف الجديد بيتكتب قبل بدء التشغيل بس، وبعده بفاتورة شراء. شاشة بدء التشغيل بتعرض الأصناف اللي سعر تكلفتها من شراء تجريبي.",
+  "pub_date": "2026-12-25T15:17:57.541Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.94/almustafa-desktop-0.1.94-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUFKT1d5QmxmMERoUkVrQlZyTXF0Wmk3MVFDUWMyTHhZRDExaUVHTjFJeUZtNmFJYm1DdWZ3UTNHd1pyTVVvbHlpdVdRQUk5RnFnb2t2SE02VjlVMkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk0NzQ2CWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjk0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuOTQKSHovRnIzUEE5anBrOWhwRzdBanhPeDVWdVp3SWZ1U2ppNnpvWEhWUURsdG9ZTjFzTGYwalU4YkhCK2FTbit3dG9QVUluSFljdFF3akR5NDRjRDdHQkE9PQo=",
-      "sha256": "b3d1ca65c130e83f4ba390cc982fc941c1877102d743ddb941de0d10f5d99c26"
+      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.95/almustafa-desktop-0.1.95-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUxxSldjckd4b2NJakMwMHArZVFaU2JWY053L1I5Tkp4SXZKdjcycS9wVnJzejU0UXErbHd6WUV3a0dUSkpBT0tyTXJ4b2pnSFUyUnBld3ZpNG9ZTlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjExODc2CWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjk1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuOTUKVVBFbW9UQ3ErYU5Rb3pqSlNuMHNtQkljRWp0bjBtNjlFbm5LRFlTNmR2OVlEblZiazY5dnEyYjg0S1I4T0R1NDJGeG9EaU5nNW1OV1dSaE1LUzVjRFE9PQo=",
+      "sha256": "ecb19fcd2c681cdde8917c4457f5022871528ca6269176591108781a20c7d606"
     }
   }
 }
