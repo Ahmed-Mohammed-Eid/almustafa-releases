@@ -1,11 +1,11 @@
 {
-  "version": "0.1.52",
+  "version": "0.1.53",
   "minVersion": "0.1.52",
   "minVersionSince": "2026-12-24T17:10:50.410Z",
-  "notes": "ألوان أهدى وأفتح في التطبيق كله، وإصلاح شكل الشريط السفلي.",
-  "pub_date": "2026-12-24T17:10:50.410Z",
+  "notes": "العهدة بتعرض الناقص من تسوية سابقة وبضاعة الفاتورة الملغية. سؤال قبل حفظ مبلغ أكبر من كل اللي على العميل. الإنتاج مش بيتسجل مرتين لو الإنترنت قطع.",
+  "pub_date": "2026-12-25T10:33:58.259Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.52/almustafa-staff-0.1.52-universal-release.apk",
-    "sha256": "c16cd34989b6e414025a1be8c406a54cab59dfb99192287b0b23a0dc568eeeda"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.53/almustafa-staff-0.1.53-universal-release.apk",
+    "sha256": "47c01d941ab1fd41905e5bf123ef919881b662c8925cbd9596729240c8a8117f"
   }
 }
