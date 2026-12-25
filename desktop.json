@@ -1,14 +1,14 @@
 {
-  "version": "0.1.93",
+  "version": "0.1.94",
   "minVersion": "0.1.92",
   "minVersionSince": "2026-12-24T17:16:48.326Z",
-  "notes": "تعديل الصنف من حساب لا يرى سعر التكلفة لم يعد يصفّرها. الأسعار والأرصدة تظهر لمن يحق له رؤيتها فقط. اعتماد بدء التشغيل يراجع الأرقام مرة أخرى لو تغيّرت. رسائل الرفض تقول السبب.",
-  "pub_date": "2026-12-25T07:59:21.639Z",
+  "notes": "زر حفظ تصحيح التحصيل في الرحلة بقى يشتغل. الخزنة بتزيد باللي اتستلم فعلًا والناقص يفضل عهدة. البرنامج بيسأل قبل بيع يعدي حد الائتمان أو تحصيل أكبر من المستحق. ملف جرد Excel بيتقري أدق.",
+  "pub_date": "2026-12-25T10:32:27.170Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.93/almustafa-desktop-0.1.93-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUhiOUtib3hjUjUwa2xLYzVFWGVPczVYUm80YjJNM1ErL2N0aUh1RDlyMksybHZNMnRLQkZJRGd2dGRxalAvVWtSZnY4amVpWDVnUmd2ckVlaElGaEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTg1NTYwCWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjkzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuOTMKeFppalIxcmlmVUdGK1M5ajFPZ1c4MGcydWt3OWF1YUVlemZuM2VLT1B1MEI0TWdBZzc4UUFkaSs3L2JLNzdldUJzZnFyQTErbUVhNnZZNTE2TWJ3REE9PQo=",
-      "sha256": "23b6e86d346ce784c288541e75c60cb52c18e8ff1f22798c42f9b1f34d3c7227"
+      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.94/almustafa-desktop-0.1.94-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUFKT1d5QmxmMERoUkVrQlZyTXF0Wmk3MVFDUWMyTHhZRDExaUVHTjFJeUZtNmFJYm1DdWZ3UTNHd1pyTVVvbHlpdVdRQUk5RnFnb2t2SE02VjlVMkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk0NzQ2CWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjk0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuOTQKSHovRnIzUEE5anBrOWhwRzdBanhPeDVWdVp3SWZ1U2ppNnpvWEhWUURsdG9ZTjFzTGYwalU4YkhCK2FTbit3dG9QVUluSFljdFF3akR5NDRjRDdHQkE9PQo=",
+      "sha256": "b3d1ca65c130e83f4ba390cc982fc941c1877102d743ddb941de0d10f5d99c26"
     }
   }
 }
