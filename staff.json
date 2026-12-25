@@ -1,11 +1,11 @@
 {
-  "version": "0.1.53",
+  "version": "0.1.54",
   "minVersion": "0.1.53",
   "minVersionSince": "2026-12-25T10:42:51.865Z",
-  "notes": "العهدة بتعرض الناقص من تسوية سابقة وبضاعة الفاتورة الملغية. سؤال قبل حفظ مبلغ أكبر من كل اللي على العميل. الإنتاج مش بيتسجل مرتين لو الإنترنت قطع.",
-  "pub_date": "2026-12-25T10:33:58.259Z",
+  "notes": "رسالة «تم إرسال الطلب للمراجع» بتفضل ظاهرة بعد إرسال آخر طلب في اليوم.",
+  "pub_date": "2026-12-25T15:19:50.278Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.53/almustafa-staff-0.1.53-universal-release.apk",
-    "sha256": "47c01d941ab1fd41905e5bf123ef919881b662c8925cbd9596729240c8a8117f"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.54/almustafa-staff-0.1.54-universal-release.apk",
+    "sha256": "06b229cffd5bb72ef81be1f2fbb193670c86536b46728df2de2f2156e8f3128d"
   }
 }
