@@ -1,14 +1,14 @@
 {
-  "version": "0.1.92",
+  "version": "0.1.93",
   "minVersion": "0.1.92",
   "minVersionSince": "2026-12-24T17:16:48.326Z",
-  "notes": "حركة جديدة في التطبيق كله، وتكبير وتصغير لكل الجداول، وكروت لاختيار الثيم.",
-  "pub_date": "2026-12-24T17:16:48.327Z",
+  "notes": "تعديل الصنف من حساب لا يرى سعر التكلفة لم يعد يصفّرها. الأسعار والأرصدة تظهر لمن يحق له رؤيتها فقط. اعتماد بدء التشغيل يراجع الأرقام مرة أخرى لو تغيّرت. رسائل الرفض تقول السبب.",
+  "pub_date": "2026-12-25T07:59:21.639Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.92/almustafa-desktop-0.1.92-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUgxL0kxS1d3Wi9KaW0vUzNpa0Y2YzM5MElzOEVnRW8vV2RsQ1JEUUt2OHAyOExoMDdQZ3lCVEQ2UklDR2wxT0hmTjU1RXUzSzR4OGkxc0tCKy84UGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTMyNjA3CWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjkyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuOTIKK0Y0dlNrWiszS0tjamZBdHBubXRYVkNyaW1vTVM2RDNVelVIT1V1c2Jld045R3piUjBXUW56aUlSWHBuMGNqaVVITVZZYjBiUU5oc3Q2ZEZpZmdLQmc9PQo=",
-      "sha256": "09fa5a2e625ac3e4c6c524bb98ca27cd3856ebe193c3fa837451f9e312941c5f"
+      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.93/almustafa-desktop-0.1.93-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUhiOUtib3hjUjUwa2xLYzVFWGVPczVYUm80YjJNM1ErL2N0aUh1RDlyMksybHZNMnRLQkZJRGd2dGRxalAvVWtSZnY4amVpWDVnUmd2ckVlaElGaEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTg1NTYwCWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjkzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuOTMKeFppalIxcmlmVUdGK1M5ajFPZ1c4MGcydWt3OWF1YUVlemZuM2VLT1B1MEI0TWdBZzc4UUFkaSs3L2JLNzdldUJzZnFyQTErbUVhNnZZNTE2TWJ3REE9PQo=",
+      "sha256": "23b6e86d346ce784c288541e75c60cb52c18e8ff1f22798c42f9b1f34d3c7227"
     }
   }
 }
