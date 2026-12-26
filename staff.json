@@ -1,11 +1,11 @@
 {
-  "version": "0.1.55",
-  "minVersion": "0.1.55",
-  "minVersionSince": "2026-12-26T09:53:05.926Z",
-  "notes": "التحصيل أو المصروف اللي النت قطع فيه بيتسجل مرة واحدة، والشاشة بتقولك. نفس المبلغ من نفس العميل في يوم تاني بيتسجل عادي. تاريخ التحضير ظاهر كامل على الشاشات الصغيرة.",
-  "pub_date": "2026-12-26T09:53:05.927Z",
+  "version": "0.1.56",
+  "minVersion": "0.1.56",
+  "minVersionSince": "2026-12-26T18:08:44.238Z",
+  "notes": "شاشة رحلات اليوم بتفتح أسرع وبتستهلك نت أقل. القوائم المفتوحة ما بتنزلش من جديد إلا لو اتغيرت.",
+  "pub_date": "2026-12-26T18:08:44.238Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.55/almustafa-staff-0.1.55-universal-release.apk",
-    "sha256": "bbca7edea14f138fd5118ae4fe01727207a77010b6ed195bfbb614a12a8f53f6"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.56/almustafa-staff-0.1.56-universal-release.apk",
+    "sha256": "ce96b013f5d34b4a52ba23df08f8f798476e2bc7028e0678eb222292958249bf"
   }
 }
