@@ -1,14 +1,14 @@
 {
-  "version": "0.1.95",
-  "minVersion": "0.1.94",
-  "minVersionSince": "2026-12-25T10:42:49.692Z",
-  "notes": "تعديل السلفة أو المكافأة أو الخصم والتراجع عنها قبل ما تدخل مرتب، ومعاها سجل بالسبب. رصيد الصنف الجديد بيتكتب قبل بدء التشغيل بس، وبعده بفاتورة شراء. شاشة بدء التشغيل بتعرض الأصناف اللي سعر تكلفتها من شراء تجريبي.",
-  "pub_date": "2026-12-25T15:17:57.541Z",
+  "version": "0.1.96",
+  "minVersion": "0.1.96",
+  "minVersionSince": "2026-12-26T09:52:27.909Z",
+  "notes": "الورق: الأرقام مش بتتكسر على سطرين، وكل فاتورة بترقيم صفحاتها وتاريخ إصدارها. لو كتبت حاجة وخرجت من غير حفظ البرنامج بيسألك الأول. Excel: كل معلومة في عمود والتواريخ بتترتب. هامش الربح محسوب على صافي الفواتير. آخر يوم عمل للموظف، ومصروف كل رحلة لرحلتها، والعملية اللي النت قطع فيها بتتسجل مرة واحدة.",
+  "pub_date": "2026-12-26T09:52:27.910Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.95/almustafa-desktop-0.1.95-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUxxSldjckd4b2NJakMwMHArZVFaU2JWY053L1I5Tkp4SXZKdjcycS9wVnJzejU0UXErbHd6WUV3a0dUSkpBT0tyTXJ4b2pnSFUyUnBld3ZpNG9ZTlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjExODc2CWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjk1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuOTUKVVBFbW9UQ3ErYU5Rb3pqSlNuMHNtQkljRWp0bjBtNjlFbm5LRFlTNmR2OVlEblZiazY5dnEyYjg0S1I4T0R1NDJGeG9EaU5nNW1OV1dSaE1LUzVjRFE9PQo=",
-      "sha256": "ecb19fcd2c681cdde8917c4457f5022871528ca6269176591108781a20c7d606"
+      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.96/almustafa-desktop-0.1.96-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUdYcTZnK21FVlRlcTk1ZHpVL0R0TGl2aStVS2kyV1YzTlNWUDlhaVEwdVphRmVvQVl4cys1OXI3b09LUjBYZDBpdklGTjVLL0RHRXozbFBMTGVtZlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjc4NzQ3CWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjk2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuOTYKTnN0VS9oclhrOUN1SlpzUStxL0F5cUJxUXJuME9QckNiQjVJZUJDdVE5MkpDOEE2VVVrRFZycnFXaHJ5RGN0WVFYRkVRQUpwYkJOYWkwOWY5T1hlRFE9PQo=",
+      "sha256": "e9629349b7c9f104d2ce4978e232a3481ce939a32af185ec13106a7ad4c4d47d"
     }
   }
 }
