@@ -1,14 +1,14 @@
 {
-  "version": "0.1.97",
-  "minVersion": "0.1.97",
-  "minVersionSince": "2026-12-26T18:04:52.850Z",
-  "notes": "الخزائن: الفورم بقى يمين جنب الرصيد والسجل شمال. المشتريات والرحلات وطلبات الصرف ومصروفات السيارات وكارت الصنف وكشف الحساب بيفتحوا بسرعة، صفحة صفحة، مهما كبر الشغل. Excel والطباعة لسه بيجمعوا كل الصفحات، وكشف الحساب بيفتح على أحدث الحركات. تعديل فاتورة الشراء الكبيرة وتقرير السيارات أسرع.",
-  "pub_date": "2026-12-26T18:04:52.851Z",
+  "version": "0.1.98",
+  "minVersion": "0.1.98",
+  "minVersionSince": "2026-12-26T19:32:09.037Z",
+  "notes": "النسخة الليلية من البيانات والصور تنزل لوحدها على جهاز المدير، مقفولة بكلمة سر يختارها.\nسجل النشاط يعرض الشهور القديمة بالبحث بالتاريخ.",
+  "pub_date": "2026-12-26T19:32:09.037Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.97/almustafa-desktop-0.1.97-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUhLWUQxUXBJS3dWamVsa2lpa3l6T2tZcE0yY1UwS0xTT3loYVo2ZHJxdm5ZVEI0Z2FQaEt3VHhYUDFPUEx4RXhTejU4RHprMlEvVHlaNVlSclBmQVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzA4MjkyCWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjk3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuOTcKdm5qQ1VkVzRjSW85NE93OW8vNVEzeEdLTThyQ0RPbFU3dlU0dnNkT3F5ZTF0OHlSakVOa1BNNk1VRUp2Y3BBMnNZRWdNNnk2cHQ4Skt1U1grVDJ5QUE9PQo=",
-      "sha256": "f93936521b1347df830d1a60cb85fb1ea525c121db0a6ccafa694b33695bbcd3"
+      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.98/almustafa-desktop-0.1.98-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUovT3pHOHBmaFo1bEJLczZ4eHBkdTdvZ2dhNExyV1AxYmdlK25qNXlZZlFjQUNnWkFWWlRMZU9BNDNQR3hJSlJsUG92N3ViK0FpeC80ZDF3d1NqL2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzEzNDA4CWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjk4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuOTgKR01RcjRMOWZWZ081dlplSC9Uei9Ba1AvbkI5MnJxTkd6UTNZZ3VqVFpNempzNkFYaldJb2FXa0NkRW1iVjgxUUk1M043RkFURkhaamljT3dKYlFpQ0E9PQo=",
+      "sha256": "b787c9606632b1ef6a2dbcabca62b605b0f06347aea7224ada77c97bc436a3c4"
     }
   }
 }
