@@ -1,11 +1,11 @@
 {
-  "version": "0.1.54",
-  "minVersion": "0.1.53",
-  "minVersionSince": "2026-12-25T10:42:51.865Z",
-  "notes": "رسالة «تم إرسال الطلب للمراجع» بتفضل ظاهرة بعد إرسال آخر طلب في اليوم.",
-  "pub_date": "2026-12-25T15:19:50.278Z",
+  "version": "0.1.55",
+  "minVersion": "0.1.55",
+  "minVersionSince": "2026-12-26T09:53:05.926Z",
+  "notes": "التحصيل أو المصروف اللي النت قطع فيه بيتسجل مرة واحدة، والشاشة بتقولك. نفس المبلغ من نفس العميل في يوم تاني بيتسجل عادي. تاريخ التحضير ظاهر كامل على الشاشات الصغيرة.",
+  "pub_date": "2026-12-26T09:53:05.927Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.54/almustafa-staff-0.1.54-universal-release.apk",
-    "sha256": "06b229cffd5bb72ef81be1f2fbb193670c86536b46728df2de2f2156e8f3128d"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.55/almustafa-staff-0.1.55-universal-release.apk",
+    "sha256": "bbca7edea14f138fd5118ae4fe01727207a77010b6ed195bfbb614a12a8f53f6"
   }
 }
