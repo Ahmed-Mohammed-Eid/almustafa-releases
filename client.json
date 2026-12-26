@@ -1,11 +1,11 @@
 {
-  "version": "0.1.45",
-  "minVersion": "0.1.44",
-  "minVersionSince": "2026-12-24T17:07:53.694Z",
-  "notes": "تسجيل الخروج من التطبيق يشتغل حتى لو الإنترنت مقطوع.",
-  "pub_date": "2026-12-25T10:22:05.091Z",
+  "version": "0.1.46",
+  "minVersion": "0.1.46",
+  "minVersionSince": "2026-12-26T18:12:48.250Z",
+  "notes": "صور الأصناف بقت أخف وأسرع وبتستهلك نت أقل، والصورة اللي ما وصلتش بترجع لوحدها.",
+  "pub_date": "2026-12-26T18:12:48.251Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/client-v0.1.45/almustafa-client-0.1.45-universal-release.apk",
-    "sha256": "88d22bb6b685ff7bfa47327e0cca9f3197ba313c189ca7ac6d36c0bf3088d010"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/client-v0.1.46/almustafa-client-0.1.46-universal-release.apk",
+    "sha256": "1ea510dcc6cd389e0295794dd59977d5c399ea0a38a359f7542063f051c95599"
   }
 }
