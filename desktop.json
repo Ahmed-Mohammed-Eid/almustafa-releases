@@ -1,14 +1,14 @@
 {
-  "version": "0.1.100",
-  "minVersion": "0.1.100",
-  "minVersionSince": "2026-12-27T11:12:56.543Z",
-  "notes": "القوائم المنسدلة تُقفل عند الانتقال منها بلوحة المفاتيح، وزر Esc يُرجع الجدول المكبّر دائمًا.",
-  "pub_date": "2026-12-27T11:12:56.544Z",
+  "version": "0.1.101",
+  "minVersion": "0.1.101",
+  "minVersionSince": "2026-12-27T12:24:47.176Z",
+  "notes": "حفظ الفاتورة بقى شغال مهما طالت كتابتها، ورسالة «انتظر اكتمال تحميل حساب الموظف» مش هتظهر تاني.",
+  "pub_date": "2026-12-27T12:24:47.177Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.100/almustafa-desktop-0.1.100-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRU1UeHVoQ3d3K1ltSjhvVXNzU21NVHVuWmlocEZJbENoeFArMVB2NW9tc1crSDltMXNyYjhJd0YrNWd2R3lyb1Q5UjlvT0lQRUNqZ01VV2JmMEJpS3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzY5OTc1CWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjEwMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEwMApXS2ZZNU92VDVlUlV4UVdWeDVvUTFsTmhjUERNOEdZQWtXMUdrZmhTZ0t2L3BuazdBSVFtd0J1SnduR2VJdEM2MUxvUHVFL0lySjhGeVVScGpKWGZDZz09Cg==",
-      "sha256": "a709acb7c3baa65882f49b6adb0f38e87efa17e4608d4e3e78017d561bdd3e27"
+      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.101/almustafa-desktop-0.1.101-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUFZY3ZpN1RlU0pheDFrQVVqSW5neThveG4ydWEyTHBCbVlxUHNBSnUrV0NhbzlSL2NZRVd1TlhYaXF3Zmp6UkZDb2VMdXFTSmJUcTUvcjNVTHhHeVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzc0Mjg2CWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjEwMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEwMQpGRXBDbTJlTE45djF1M2dLaTNPZldWY2ROTUw1cHgyb2pna2VYbHE1S01tOE5WcmhIVDhCN2RKUHZZVzRLdHE4NGJqNzljeTlXMVV6S3Y1cHBoWFBBdz09Cg==",
+      "sha256": "d99aa0dec2a14e6ece1a9a7acc19032fe94ac4f372e0873fc454c526670b565a"
     }
   }
 }
