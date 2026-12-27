@@ -1,11 +1,11 @@
 {
-  "version": "0.1.57",
-  "minVersion": "0.1.57",
-  "minVersionSince": "2026-12-27T06:51:47.983Z",
-  "notes": "كمية المرتجع بقت مربوطة بالصنف نفسه: لو المكتب عدّل حاجة وانت بتكتب، الكمية بتفضل على الصنف اللي اخترته.",
-  "pub_date": "2026-12-27T06:51:47.984Z",
+  "version": "0.1.58",
+  "minVersion": "0.1.58",
+  "minVersionSince": "2026-12-27T11:14:31.758Z",
+  "notes": "لو الشبكة بطيئة وفتحت الفاتورة التالية، تظل فيها ويبقى ما كتبته كما هو.",
+  "pub_date": "2026-12-27T11:14:31.759Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.57/almustafa-staff-0.1.57-universal-release.apk",
-    "sha256": "afa9ee5d9aa56ad12bbedb759a2a9f5fea5c43dab70e28e2a9cffcccad2f2291"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.58/almustafa-staff-0.1.58-universal-release.apk",
+    "sha256": "e500dc1025a8639e8ccd0d08bd5cec4217b6be102ce16fe7dc7e3e098013f3ee"
   }
 }
