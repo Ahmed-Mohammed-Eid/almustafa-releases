@@ -1,11 +1,11 @@
 {
-  "version": "0.1.56",
-  "minVersion": "0.1.56",
-  "minVersionSince": "2026-12-26T18:08:44.238Z",
-  "notes": "شاشة رحلات اليوم بتفتح أسرع وبتستهلك نت أقل. القوائم المفتوحة ما بتنزلش من جديد إلا لو اتغيرت.",
-  "pub_date": "2026-12-26T18:08:44.238Z",
+  "version": "0.1.57",
+  "minVersion": "0.1.57",
+  "minVersionSince": "2026-12-27T06:51:47.983Z",
+  "notes": "كمية المرتجع بقت مربوطة بالصنف نفسه: لو المكتب عدّل حاجة وانت بتكتب، الكمية بتفضل على الصنف اللي اخترته.",
+  "pub_date": "2026-12-27T06:51:47.984Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.56/almustafa-staff-0.1.56-universal-release.apk",
-    "sha256": "ce96b013f5d34b4a52ba23df08f8f798476e2bc7028e0678eb222292958249bf"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/staff-v0.1.57/almustafa-staff-0.1.57-universal-release.apk",
+    "sha256": "afa9ee5d9aa56ad12bbedb759a2a9f5fea5c43dab70e28e2a9cffcccad2f2291"
   }
 }
