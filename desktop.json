@@ -1,14 +1,14 @@
 {
-  "version": "0.1.98",
-  "minVersion": "0.1.98",
-  "minVersionSince": "2026-12-26T19:32:09.037Z",
-  "notes": "النسخة الليلية من البيانات والصور تنزل لوحدها على جهاز المدير، مقفولة بكلمة سر يختارها.\nسجل النشاط يعرض الشهور القديمة بالبحث بالتاريخ.",
-  "pub_date": "2026-12-26T19:32:09.037Z",
+  "version": "0.1.99",
+  "minVersion": "0.1.99",
+  "minVersionSince": "2026-12-27T06:57:00.667Z",
+  "notes": "سجل الخزنة الرئيسية وخزنة نقطة البيع بيفتح على حركات اليوم، ولكل الفترات اضغط على «الفترة: اليوم».\nالأعمدة بالترتيب الجديد: التاريخ، القيمة، الحركة، البيان.",
+  "pub_date": "2026-12-27T06:57:00.667Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.98/almustafa-desktop-0.1.98-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUovT3pHOHBmaFo1bEJLczZ4eHBkdTdvZ2dhNExyV1AxYmdlK25qNXlZZlFjQUNnWkFWWlRMZU9BNDNQR3hJSlJsUG92N3ViK0FpeC80ZDF3d1NqL2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzEzNDA4CWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjk4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuOTgKR01RcjRMOWZWZ081dlplSC9Uei9Ba1AvbkI5MnJxTkd6UTNZZ3VqVFpNempzNkFYaldJb2FXa0NkRW1iVjgxUUk1M043RkFURkhaamljT3dKYlFpQ0E9PQo=",
-      "sha256": "b787c9606632b1ef6a2dbcabca62b605b0f06347aea7224ada77c97bc436a3c4"
+      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.99/almustafa-desktop-0.1.99-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUlESmJYSGVyeCsvcC9VTklRUElHUHN3NGMvYTFmaVArYmw2bFRHN3VJbkU4b2ExTldyTUVPdFF3QTI1NEk5a1pKTDVQOWF5WFFlVDI1WG0wQWFYTWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzU0NjE5CWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjk5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuOTkKaEI1eWpidkwvY05GclZlTS9HaUFjUzcxemZtNzc3anJTczV0a3g1Nkp5RVRCVEtQVjIrY25WWnZWSzU3aXZyZVRsV291OHliK21ZTDViemNLamhmQ1E9PQo=",
+      "sha256": "298d50b4b457198994ef0204d79455f35f3a7bec2ec9efe15261d3cd76ca718f"
     }
   }
 }
