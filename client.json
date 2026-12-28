@@ -1,11 +1,11 @@
 {
-  "version": "0.1.46",
+  "version": "0.1.47",
   "minVersion": "0.1.46",
   "minVersionSince": "2026-12-26T18:12:48.250Z",
-  "notes": "صور الأصناف بقت أخف وأسرع وبتستهلك نت أقل، والصورة اللي ما وصلتش بترجع لوحدها.",
-  "pub_date": "2026-12-26T18:12:48.251Z",
+  "notes": "صور الأصناف أكبر وأوضح، وعرض جديد للصور: قلّبها بإصبعك وكبّرها بنقرتين واطلب من نفس المكان.",
+  "pub_date": "2026-12-28T10:56:34.460Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/client-v0.1.46/almustafa-client-0.1.46-universal-release.apk",
-    "sha256": "1ea510dcc6cd389e0295794dd59977d5c399ea0a38a359f7542063f051c95599"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/client-v0.1.47/almustafa-client-0.1.47-universal-release.apk",
+    "sha256": "4b8a9498c7024060c2906a581a06ba4cd67b6264705a613588a6849144f4ce5d"
   }
 }
