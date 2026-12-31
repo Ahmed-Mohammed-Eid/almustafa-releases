@@ -1,14 +1,14 @@
 {
-  "version": "0.1.102",
+  "version": "0.1.103",
   "minVersion": "0.1.101",
   "minVersionSince": "2026-12-27T12:24:47.176Z",
-  "notes": "ملف الجرد بيقبل أصناف وعملاء وموردين جداد في صفوف تحت الموجودين",
-  "pub_date": "2026-12-31T07:52:36.206Z",
+  "notes": "استيراد العملاء من Excel بياخد أيام التوصيل لكل عميل",
+  "pub_date": "2026-12-31T09:25:43.605Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.102/almustafa-desktop-0.1.102-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUpOTzhiUGhmVGQ0QlFjTzU3VFYxY1VMWlhnbStlY2ltcFVHOUI5anRlKzBzTE1VbHBHa2tpWklnb2FTOStmMnp3OFR4WWlCUVo2L2x6U1U5TVh1SHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzAzNTU0CWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjEwMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEwMgpkZ3RlSE5JaGZZVkJWTndNTlJGakg1cEJKMmJjck05RFAvajZkSUhCNW1IclVxaFFoL2VQTFNtdTcydFlQc1o5cHNtS0NjNjZVenVvdjhNbTNjaGFDZz09Cg==",
-      "sha256": "06f4563eb2417a46752128ce6d980c4c1945d0c25097a5070410e665a0d7f904"
+      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.103/almustafa-desktop-0.1.103-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUtaZ091RnpEaXRHeVprbldlWGtmNmxHUURvWDVtMis0Y3VZbWxaNEFnUHpXT1d2V2luN1J6ZU9RV0xScEdyVHh4Qzk2eUYvc0R6b253b2hvRFU3Mnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA5MTQyCWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjEwM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEwMwpOc3RVSWZDR1lNZkNldldFREZ4K2M5ME00UkdqK2t6QTM1SWg0SVI0aDF4ZlFuNkVwV09wTjFtZFl3YXlhQkxpVkVtTkVzb09Ec2JRRS9TN1V6TitDZz09Cg==",
+      "sha256": "9ea6b0b4d7ec774231b7f4535549284b2319e71469e472a7ba1668ee32521aeb"
     }
   }
 }
