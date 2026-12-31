@@ -1,11 +1,11 @@
 {
-  "version": "0.1.50",
+  "version": "0.1.51",
   "minVersion": "0.1.49",
   "minVersionSince": "2026-12-29T06:02:07.833Z",
-  "notes": "الصورة بتملى الشاشة من غير إطار أبيض حواليها",
-  "pub_date": "2026-12-31T07:49:44.245Z",
+  "notes": "الصورة بتملى الشاشة من غير إطار أبيض، وبترجع لمكانها من غير رمشة",
+  "pub_date": "2026-12-31T08:00:46.245Z",
   "android": {
-    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/client-v0.1.50/almustafa-client-0.1.50-universal-release.apk",
-    "sha256": "d4ec036a6f2618d108b6139a63f7d5dcb7c66574f6814da3bfacf6751cd703dd"
+    "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/client-v0.1.51/almustafa-client-0.1.51-universal-release.apk",
+    "sha256": "b34a16bd2484bf27295c138c8cb7a093bb061424bf53c301496fc0a9b37f8a38"
   }
 }
