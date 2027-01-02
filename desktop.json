@@ -1,14 +1,14 @@
 {
-  "version": "0.1.109",
-  "minVersion": "0.1.109",
-  "minVersionSince": "2027-01-02T13:58:04.958Z",
-  "notes": "إصلاح هوامش طباعة فواتير الـ 80مم لتمتد بعرض الورقة بالكامل، وتكبير الخط بشكل واضح، وإزالة عبارة الشكر والعملة من أسفل الفاتورة.",
-  "pub_date": "2027-01-02T13:58:04.959Z",
+  "version": "0.1.110",
+  "minVersion": "0.1.110",
+  "minVersionSince": "2027-01-02T14:23:32.087Z",
+  "notes": "ضبط هوامش نافذة الطباعة تلقائيًا على الحد الأدنى (Minimum) وإيقاف الرأس والتذييل التلقائي عند تشغيل البرنامج.",
+  "pub_date": "2027-01-02T14:23:32.087Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.109/almustafa-desktop-0.1.109-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUFOa0JyMUVJZFRTQmR6bHl2VkdvK3V3SkJIa25IUTFaaCs2S2gvS25HQ1hSUHBMbTRNYVQ2UC82V054WCtyQkV3TzduS3A2MENSQ293ZWtOTEN2NWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODk4Mjg0CWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjEwOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEwOQpleUQ2Wis5NHY5UmVWV1FMZk9YN1hTcWtCa1FRMGw1VlhOZWVSUTBCSkx1R3Z6bFRlWmpYWTFvblRzMUVoNFVGUGxwMW1kdFAwQkF1K0pZK21DTEREQT09Cg==",
-      "sha256": "a7d8cb79a0fe052c5cc379870e8e1b0c64c093fe0b5e1bc3855977ef821113ea"
+      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.110/almustafa-desktop-0.1.110-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRVBpMnRYNGR1L1hoV0tGVldvNTVOSUlxb0xRQzdwU1o2a1Y2ZzhMeGNVU2lXUVhXc21ycS9SR3NTbzRrNmRRa1NCekcxenZUdVJRdytTMEZsbXdnVGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODk5ODExCWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjExMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjExMApsMk5XalpvaXhRTzh3Y3hOOGNZN1lDVWVhL2JUSmhLK0F6OXNVVGZDVHNYeUtvdUFYQWhwOCtXYlJlY3NvajhScjBFRDBqZGpNdjRjcDNBUHVObGJDUT09Cg==",
+      "sha256": "c6f4eb6773aa77361e2c8795171e8fa20158c3c4045ee71cd6681fc1600ea6e4"
     }
   }
 }
