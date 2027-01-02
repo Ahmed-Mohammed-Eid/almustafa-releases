@@ -1,14 +1,14 @@
 {
-  "version": "0.1.106",
-  "minVersion": "0.1.106",
-  "minVersionSince": "2027-01-02T11:26:38.208Z",
-  "notes": "توسيع قائمة اختيار الأصناف لإظهار الأسماء كاملة، إظهار الحساب السابق وإجمالي الفاتورة مع الحساب السابق في فواتير نقطة البيع وعند إعادة الطباعة، تكبير خط عمود الرصيد والمعدل الطبيعي في الأصناف، وإضافة تحديد العملاء لطباعة المحددين بأرصدتهم وبياناتهم.",
-  "pub_date": "2027-01-02T11:26:38.208Z",
+  "version": "0.1.107",
+  "minVersion": "0.1.107",
+  "minVersionSince": "2027-01-02T12:14:03.327Z",
+  "notes": "إظهار سعر الصنف (حسب فئة العميل: جملة أو قطاعي) بدلًا من الوحدة في قائمة اختيار الأصناف بالفواتير (الكود - الصنف - السعر - الشركة - المتاح).",
+  "pub_date": "2027-01-02T12:14:03.327Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.106/almustafa-desktop-0.1.106-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUhGYk56OE1WMTRFbGdxaDBlZ3Q1NTY0U2FXenM4NUtzaloxdmNWZ2U4di9laVV1eFpYOTdXNTJlUEJBc3RqaVgxY1R3WFY3aS9Yc1lybjUvcUpRaFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODg5MTk3CWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjEwNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEwNgpyK1VQYU04SWVNSCtPS2NtR3J2ZXRrTlRLMDIxcWNRSjNFVENrQ05reVAxY2ZuTGVSR2lCc2hnd2w5ZHIxYnlNQUdLclZVdWNIc2hvM2ZubjVwOXpBdz09Cg==",
-      "sha256": "1fb510711ff199441bbdf25f21bff691016c69e56e913ec504966cc95b6eb10a"
+      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.107/almustafa-desktop-0.1.107-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUFCbG9oNGRJYlRzYTl5OVN3Wk85Vll0VmwxOTYwRHNjQmdiamdBRWtlcnBUWDJTTm0xQXdtdTJ0MmVrVWlnUnc0T2tPMlJmcmpNeHZUTlB0RTJKNlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODkyMDQyCWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjEwN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEwNwpPV2pRbFRkS0l0eWgyKzZTZC82dnV6MFp4YVhmWXdraXNhVDBnbnp2cUduemptWWlwK2Q0eWJ5VnFDVFBPM3JZam0wbk9XN1FwTVh0b0xuZTNuRGRBdz09Cg==",
+      "sha256": "1dca0c02e089e5fe64bc05ea2e8f196382d71556a89f128a3e0069d2d299bc4a"
     }
   }
 }
