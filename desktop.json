@@ -1,14 +1,14 @@
 {
-  "version": "0.1.110",
-  "minVersion": "0.1.110",
-  "minVersionSince": "2027-01-02T14:23:32.087Z",
-  "notes": "ضبط هوامش نافذة الطباعة تلقائيًا على الحد الأدنى (Minimum) وإيقاف الرأس والتذييل التلقائي عند تشغيل البرنامج.",
-  "pub_date": "2027-01-02T14:23:32.087Z",
+  "version": "0.1.111",
+  "minVersion": "0.1.111",
+  "minVersionSince": "2027-01-02T14:59:48.089Z",
+  "notes": "إضافة أرشفة فواتير نقطة البيع والعودة لاستكمالها، وإصلاح عرض الحساب السابق بعد الحفظ وإخفائه عندما يكون الرصيد السابق صفراً.",
+  "pub_date": "2027-01-02T14:59:48.090Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.110/almustafa-desktop-0.1.110-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRVBpMnRYNGR1L1hoV0tGVldvNTVOSUlxb0xRQzdwU1o2a1Y2ZzhMeGNVU2lXUVhXc21ycS9SR3NTbzRrNmRRa1NCekcxenZUdVJRdytTMEZsbXdnVGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODk5ODExCWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjExMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjExMApsMk5XalpvaXhRTzh3Y3hOOGNZN1lDVWVhL2JUSmhLK0F6OXNVVGZDVHNYeUtvdUFYQWhwOCtXYlJlY3NvajhScjBFRDBqZGpNdjRjcDNBUHVObGJDUT09Cg==",
-      "sha256": "c6f4eb6773aa77361e2c8795171e8fa20158c3c4045ee71cd6681fc1600ea6e4"
+      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.111/almustafa-desktop-0.1.111-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRUdYR3JVQ21ETEtrZy9ubnE1V0E5d0YybjNlbXJpUUoyZU5RTlNxejhvU0JsU0srR0RjajJWMjJtelNremxEVUdTWUVzNFE3cGlTVUpDUVRocjljeWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTAxOTg3CWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjExMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjExMQoyeVh5cStVbUpsRVIzdFluR3lEblhXUzUyckxMQVlaZUkwOC9rSkJuZC9RMG1IV084cEpCSlQ0N0FGM1l5N0VUb3BNbDJFWkcwOVNNVFduN09tRmNDQT09Cg==",
+      "sha256": "19903b0cb923950f147408c2522709edb8f0de9ed36aa0bcb51565e3e91938e4"
     }
   }
 }
