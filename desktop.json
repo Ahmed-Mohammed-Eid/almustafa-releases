@@ -1,14 +1,14 @@
 {
-  "version": "0.1.104",
-  "minVersion": "0.1.104",
-  "minVersionSince": "2027-01-02T07:54:43.243Z",
-  "notes": "دعم التنقل بالأسهم وتظليل الصفوف في الفواتير والجداول",
-  "pub_date": "2027-01-02T07:54:43.243Z",
+  "version": "0.1.105",
+  "minVersion": "0.1.105",
+  "minVersionSince": "2027-01-02T08:25:04.297Z",
+  "notes": "البحث عن الأصناف في فواتير البيع والشراء يحتفظ بكلمة البحث في السطر التالي ويحددها تلقائيًا لتغييرها بالكتابة مباشرة.",
+  "pub_date": "2027-01-02T08:25:04.297Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.104/almustafa-desktop-0.1.104-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRU9sMVhaTy9CVk1ZWktGYkxsZU5VQWI0Ump4anViUUxWTHB3TFdSVCtIaDNHbGQweGhUYlo1UzZCMW5Rc2RjalpCRXRqemx6dWs4RnlDb0l0MUxEd0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc2NDgxCWZpbGU62LTYsdmD2Kkg2KfZhNmF2LXYt9mB2YlfMC4xLjEwNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEwNApORTE3WjZYd2hWOFd3ZDFrR0N1ZFBsbWtzZXpveFQvUkcxQWlHSStRVDVSOHFETmd1K3ByWW1KZ0xWZytBOGN0S0swRnArSkNkMkRaWnFOMVVlSndBQT09Cg==",
-      "sha256": "5d9de0165d16c4db1e9a3d7f207e43462e338eb927d5fbc12f7d8a011b052457"
+      "url": "https://github.com/Ahmed-Mohammed-Eid/almustafa-releases/releases/download/desktop-v0.1.105/almustafa-desktop-0.1.105-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc3pBbWc0dlhZRU1hOHhKenVoQ09OVDM4eFk0eFkzbWJDWERuSkNjSlI1UjRTdEdGc2gyVnBSVXFrU3pjWU50NUtSd3ZsbHFIN2daZnM4SlpsQWFQVHFrYTl3bi9hTUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc4MTgxCWZpbGU6YWxtdXN0YWZhLWRlc2t0b3AtMC4xLjEwNS14NjQtc2V0dXAuZXhlCnIrU3VydjRWWDZhb3gySmlleU1KYTczUm9zeWozYTNIY2xVUVFaVm9lNzZjUGxuajkvVGxPZ3duaVd5T05GNWVpNEVMekNJRXB1M0xrSTlaRzNwekRRPT0K",
+      "sha256": "be3c6d38b70356bd6868a74527efa2a58c69937e2c6e1ed792b2ae8573a5bd70"
     }
   }
 }
